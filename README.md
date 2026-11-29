@@ -10,7 +10,7 @@ If you'd like to chat, reach me on [LinkedIn]([[https://x.com/yourhandle](https:
 
 #### Building
 
-- **[Project Name 1](https://github.com/fairuzardion/project-1)** ![Stars](https://img.shields.io/github/stars/fairuzardion/project-1?style=flat&color=gold) - One sentence: what it does and who it's for.
+- **[Project Name 1]([https://github.com/fairuzardion/project-1](https://github.com/fairuzardion/VirlySentry_SourceCodeScanner))** ![Stars](https://img.shields.io/github/stars/fairuzardion/project-1?style=flat&color=gold) - This project I created for scanning folder/file to check vulnerability code.
 - **[Project Name 2](https://github.com/fairuzardion/project-2)** ![Stars](https://img.shields.io/github/stars/fairuzardion/project-2?style=flat&color=gold) - One-line description.
 - **[Course Project](https://github.com/fairuzardion/project-3)** - One-line description.
 
