@@ -11,7 +11,7 @@ If you'd like to chat or collaborate, reach me on [LinkedIn](https://www.linkedi
 #### Building
 
 - **[VirlySentry_SourceCodeScanner](https://github.com/fairuzardion/VirlySentry_SourceCodeScanner)** ![Stars](https://img.shields.io/github/stars/fairuzardion/VirlySentry_SourceCodeScanner?style=flat&color=gold) - Scans folders and files to detect vulnerable code.
-- **[video-integrity-verifier](https://github.com/fairuzardion/video-integrity-verifier)** ![Stars](https://img.shields.io/github/stars/fairuzardion/video-integrity-verifier?style=flat&color=gold) - [Describe what it verifies, e.g. checks whether a video file has been tampered with.]
+- **[video-integrity-verifier](https://github.com/fairuzardion/video-integrity-verifier)** ![Stars](https://img.shields.io/github/stars/fairuzardion/video-integrity-verifier?style=flat&color=gold) - Analyze video that video has been edited (e.g cut) to avoided fake information.
 
 #### Tech stack
 
