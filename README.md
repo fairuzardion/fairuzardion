@@ -1,14 +1,13 @@
-### Hey, I'm Fairuz 👋
+### Hey, I'm Fairuz
 
 [![GitHub](https://img.shields.io/badge/GitHub-fairuzardion-181717?style=flat&logo=github)](https://github.com/fairuzardion)
-[![X](https://img.shields.io/badge/X-@yourhandle-000?style=flat&logo=x)](https://x.com/yourhandle)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fairuz-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/yourhandle)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fairuz-0A66C2?style=flat&logo=linkedin)]([https://linkedin.com/in/yourhandle](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/))
 
 I'm a [student/developer/...] interested in Programming, CyberSecurity, and Quantum Computing.
 I write about what I'm learning and building on my [blog/Medium/Notion](https://yourlink).
 
 Lately I've been focusing on digging some CyberSecurity things.
-If you'd like to chat, reach me on [LinkedIn]([https://x.com/yourhandle](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/)).
+If you'd like to chat, reach me on [LinkedIn]([[https://x.com/yourhandle](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/)](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/)).
 
 #### Building
 
