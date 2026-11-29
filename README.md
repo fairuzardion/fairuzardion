@@ -21,4 +21,6 @@ If you'd like to chat, reach me on [LinkedIn](https://www.linkedin.com/in/fairuz
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-17-blue?logo=java)
 ![Linux](https://img.shields.io/badge/linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white.svg)](https://www.typescriptlang.org/)
+
 
