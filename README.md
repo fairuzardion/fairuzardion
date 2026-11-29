@@ -1,20 +1,20 @@
-### Halo, aku Fairuz 👋
+### Hey, I'm Fairuz 👋
 
 [![GitHub](https://img.shields.io/badge/GitHub-fairuzardion-181717?style=flat&logo=github)](https://github.com/fairuzardion)
-[![X](https://img.shields.io/badge/X-@usernamemu-000?style=flat&logo=x)](https://x.com/usernamemu)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fairuz-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/usernamemu)
+[![X](https://img.shields.io/badge/X-@yourhandle-000?style=flat&logo=x)](https://x.com/yourhandle)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fairuz-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/yourhandle)
 
-Aku [mahasiswa/developer/...] yang tertarik di [bidang 1], [bidang 2], dan [bidang 3].
-Aku menulis tentang apa yang sedang kupelajari dan kubuat di [blog/Medium/Notion](https://linkmu).
+I'm a [student/developer/...] interested in Programming, CyberSecurity, and Quantum Computing.
+I write about what I'm learning and building on my [blog/Medium/Notion](https://yourlink).
 
-Belakangan ini aku sedang fokus ke [topik yang lagi kamu dalami, misalnya pemrograman, web, data].
-Kalau mau berdiskusi atau kolaborasi soal [topik], hubungi aku lewat [X](https://x.com/usernamemu) atau [email](mailto:emailmu@gmail.com).
+Lately I've been focusing on digging some CyberSecurity things.
+If you'd like to chat, reach me on [LinkedIn]([https://x.com/yourhandle](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/)).
 
-#### Yang sedang kubangun
+#### Building
 
-- **[Nama Proyek 1](https://github.com/fairuzardion/proyek-1)** ![Stars](https://img.shields.io/github/stars/fairuzardion/proyek-1?style=flat&color=gold) - Satu kalimat: proyek ini ngapain dan buat siapa.
-- **[Nama Proyek 2](https://github.com/fairuzardion/proyek-2)** ![Stars](https://img.shields.io/github/stars/fairuzardion/proyek-2?style=flat&color=gold) - Satu kalimat deskripsi.
-- **[Tugas/Proyek Kuliah](https://github.com/fairuzardion/proyek-3)** - Satu kalimat deskripsi.
+- **[Project Name 1](https://github.com/fairuzardion/project-1)** ![Stars](https://img.shields.io/github/stars/fairuzardion/project-1?style=flat&color=gold) - One sentence: what it does and who it's for.
+- **[Project Name 2](https://github.com/fairuzardion/project-2)** ![Stars](https://img.shields.io/github/stars/fairuzardion/project-2?style=flat&color=gold) - One-line description.
+- **[Course Project](https://github.com/fairuzardion/project-3)** - One-line description.
 
 #### Tech stack
 
@@ -22,11 +22,11 @@ Kalau mau berdiskusi atau kolaborasi soal [topik], hubungi aku lewat [X](https:/
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 
-#### Kontribusi open source
+#### Contributing to
 
-- **[Nama Repo](https://github.com/owner/repo)** - Apa yang kamu perbaiki atau tambahkan (isi hanya kalau memang pernah kontribusi).
+- **[Repo Name](https://github.com/owner/repo)** -
 
-#### Lagi belajar
+#### Currently learning
 
-- [Hal 1, misalnya struktur data / Matematika Diskret]
-- [Hal 2]
+- 
+- 
