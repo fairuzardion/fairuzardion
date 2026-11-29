@@ -6,7 +6,7 @@
 I'm a student interested in programming, cybersecurity, and quantum computing.
 
 Lately I've been digging into cybersecurity, building tools that find vulnerabilities and verify integrity.
-If you'd like to chat or collaborate, reach me on [LinkedIn](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/).
+If you'd like to chat, reach me on [LinkedIn](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/).
 
 #### Building
 
