@@ -3,8 +3,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-fairuzardion-181717?style=flat&logo=github)](https://github.com/fairuzardion)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fairuz-0A66C2?style=flat&logo=linkedin)]([https://linkedin.com/in/yourhandle](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/))
 
-I'm a [student/developer/...] interested in Programming, CyberSecurity, and Quantum Computing.
-I write about what I'm learning and building on my [blog/Medium/Notion](https://yourlink).
+I'm a Student interested in Programming, CyberSecurity, and Quantum Computing.
 
 Lately I've been focusing on digging some CyberSecurity things.
 If you'd like to chat, reach me on [LinkedIn]([[https://x.com/yourhandle](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/)](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/)).
