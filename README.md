@@ -5,7 +5,7 @@
 
 I'm a student interested in programming and cybersecurity.
 
-Lately I've been digging into cybersecurity, building tools that find vulnerabilities and verify integrity.
+Lately I've been digging into cybersecurity, building tools that find vulnerabilities and verify integrity
 If you'd like to chat, reach me on [LinkedIn](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/).
 
 #### Building
