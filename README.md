@@ -3,8 +3,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-fairuzardion-181717?style=flat&logo=github)](https://github.com/fairuzardion)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Fairuz-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/)
 
-I'm a student interested in programming and cybersecurity.
-
 Lately I've been digging into cybersecurity, building tools that find vulnerabilities and verify integrity.
 If you'd like to chat, reach me on [LinkedIn](https://www.linkedin.com/in/fairuz-raihan-ardion-68494b35a/).
 
