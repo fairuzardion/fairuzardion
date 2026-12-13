@@ -10,6 +10,7 @@ If you'd like to chat, reach me on [LinkedIn](https://www.linkedin.com/in/fairuz
 
 - **[VirlySentry_SourceCodeScanner](https://github.com/fairuzardion/VirlySentry_SourceCodeScanner)** ![Stars](https://img.shields.io/github/stars/fairuzardion/VirlySentry_SourceCodeScanner?style=flat&color=gold) - Scans folders and files to detect vulnerable code.
 - **[virl](https://github.com/fairuzardion/virl)** ![Stars](https://img.shields.io/github/stars/fairuzardion/virl?style=flat&color=gold) - Virl programming language.
+- **[virl](https://github.com/fairuzardion/Auto-Subdomain-Takeovers)** ![Stars](https://img.shields.io/github/stars/fairuzardion/Auto-Subdomain-Takeovers?style=flat&color=gold) - Auto scanning subdomain takeover with Virtual Private Server.
 
 #### Tech stack
 
