@@ -17,29 +17,6 @@
 
 ---
 
-## About
-
-I'm an Informatics Engineering student interested in software development. I enjoy building software that works well and learning how to make it secure from the start.
-
-<img align="right" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="130" alt="cat typing" />
-
-Right now I'm focused on:
-
-- Web and network security fundamentals
-- Secure coding practices
-- Backend and API development
-- Building personal projects from start to finish
-
-<br clear="right" />
-
-## Interests
-
-| Software Development |
-|---|
-| Backend and API development |
-| Network and Linux fundamentals | Clean, maintainable code |
-| Git workflow and collaboration |
-
 ## Tech Stack
 
 <p>
