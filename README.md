@@ -2,7 +2,7 @@
 
 <p align="center">
   Informatics Engineering Student<br>
-  Cyber Security &middot; Software Development
+  Interest in Software Development
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 
 ## About
 
-I'm an Informatics Engineering student interested in cyber security and software development. I enjoy building software that works well and learning how to make it secure from the start.
+I'm an Informatics Engineering student interested in software development. I enjoy building software that works well and learning how to make it secure from the start.
 
 <img align="right" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="130" alt="cat typing" />
 
@@ -34,11 +34,11 @@ Right now I'm focused on:
 
 ## Interests
 
-| Cyber Security | Software Development |
-|---|---|
-| Web application security | Backend and API development |
+| Software Development |
+|---|
+| Backend and API development |
 | Network and Linux fundamentals | Clean, maintainable code |
-| CTF and hands-on labs | Git workflow and collaboration |
+| Git workflow and collaboration |
 
 ## Tech Stack
 
