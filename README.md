@@ -60,10 +60,6 @@ Right now I'm focused on:
   <img src="https://streak-stats.demolab.com/?user=fairuzardion&theme=tokyonight&hide_border=true&border_radius=10" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fairuzardion&theme=tokyo-night&hide_border=true&area=true" width="95%" />
-</p>
-
 ---
 
 <p align="center">
