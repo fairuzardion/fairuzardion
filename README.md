@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-333333?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="mailto:fairuzra08@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/FairuzRaihanArdion"><img src="https://img.shields.io/badge/LinkedIn-333333?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/fairuzardion"><img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" /></a>
 </p>
 
 ---
