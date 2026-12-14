@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="GANTI_DENGAN_LINK_GIF_KUCING_1" width="120" alt="cat" />
+  <img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="120" alt="cat coding" />
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 I'm an Informatics Engineering student interested in cyber security and software development. I enjoy building software that works well and learning how to make it secure from the start.
 
-<img align="right" src="GANTI_DENGAN_LINK_GIF_KUCING_2" width="130" alt="cat" />
+<img align="right" src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="130" alt="cat typing" />
 
 Right now I'm focused on:
 
@@ -59,6 +59,6 @@ Right now I'm focused on:
 ---
 
 <p align="center">
-  <img src="GANTI_DENGAN_LINK_GIF_KUCING_3" width="90" alt="cat" /><br>
+  <img src="https://media.giphy.com/media/7NoNw4pMNTvgc/giphy.gif" width="90" alt="cat" /><br>
   <sub>Thanks for stopping by.</sub>
 </p>
