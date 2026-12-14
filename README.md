@@ -52,8 +52,16 @@ Right now I'm focused on:
 ## GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=00000000&title_color=888888&text_color=888888&icon_color=888888" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=888888&text_color=888888" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fairuzardion&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fairuzardion&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&border_radius=10" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=fairuzardion&theme=tokyonight&hide_border=true&border_radius=10" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fairuzardion&theme=tokyo-night&hide_border=true&area=true" width="95%" />
 </p>
 
 ---
