@@ -20,7 +20,7 @@
 ## Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,java,c,js,html,css,bash&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=py,php,c,js,html,css,bash&theme=dark" />
 </p>
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,mysql,postgres,docker,git,linux,vscode&theme=dark" />
