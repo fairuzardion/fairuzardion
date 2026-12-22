@@ -1,44 +1,33 @@
-<div align="center">
-
-# Fairuz Raihan Ardion
-
-**Informatics Engineering Student · Software Development**
-
-[![Email](https://img.shields.io/badge/Email-fairuzra08%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=white)](mailto:fairuzra08@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fairuz%20Ardion-18181B?style=flat-square&logo=linkedin&logoColor=white)](https://id.linkedin.com/in/fairuz-raihan-ardion-68494b35a)
-[![GitHub](https://img.shields.io/badge/GitHub-fairuzardion-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/fairuzardion)
-
-</div>
-
-<br>
-
-## About
-
-- Focused on building reliable software, clean architecture, and practical tooling.
-- Interested in backend/full-stack systems, code quality, and developer workflows.
-- Open to **internships**, **collaborations**, and **junior software engineering roles**.
-
-## Tech Stack
-
-| Layer | Tools |
-| :--- | :--- |
-| **Languages** | `Python` `JavaScript / TypeScript` `PHP` `SQL` |
-| **Workflow & Tooling** | `Git` `GitHub` `Linux` `Docker` |
-
-## GitHub Activity
+<h1 align="center">Fairuz Raihan Ardion</h1>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fairuzardion&show_icons=true&theme=github_dark&hide_border=true&border_radius=8" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fairuzardion&layout=compact&langs_count=6&theme=github_dark&hide_border=true&border_radius=8" alt="Top Languages" />
+  Informatics Engineering Student<br>
+  Interest in Software Development
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fairuzardion&theme=dark&hide_border=true&border_radius=8" alt="GitHub Streak" />
+  <img src="https://media.giphy.com/media/3oKIPnAiaMCws8nOsE/giphy.gif" width="120" alt="cat coding" />
+</p>
+
+<p align="center">
+  <a href="mailto:fairuzra08@gmail.com"><img src="https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/https://id.linkedin.com/in/fairuz-raihan-ardion-68494b35a"><img src="https://img.shields.io/badge/LinkedIn-333333?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/fairuzardion"><img src="https://img.shields.io/badge/GitHub-333333?style=flat-square&logo=github&logoColor=white" /></a>
+</p>
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fairuzardion&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&border_radius=10" />
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://media.giphy.com/media/7NoNw4pMNTvgc/giphy.gif" width="56" alt="cat" /><br>
+  <img src="https://media.giphy.com/media/7NoNw4pMNTvgc/giphy.gif" width="90" alt="cat" /><br>
   <sub>Thanks for stopping by.</sub>
 </p>
+
+bro lebih bagusin ini nya bro tapi ga norak
