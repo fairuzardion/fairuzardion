@@ -4,11 +4,11 @@
 Student into **programming**, **cybersecurity**, and **quantum computing**. Currently digging into cybersecurity.
 
 ### Projects
-<p align="center">
-  <a href="https://github.com/fairuzardion/VirlySentry_SourceCodeScanner"><img src="./virlysentry.svg" width="49%" alt="VirlySentry" /></a>
-  <a href="https://github.com/fairuzardion/if-fundamentals"><img src="./fundamentals.svg" width="49%" alt="if-fundamentals" /></a>
-</p>
+- [VirlySentry_SourceCodeScanner](https://github.com/fairuzardion/VirlySentry_SourceCodeScanner): static source code security scanner
+- [video-integrity-verifier](https://github.com/fairuzardion/video-integrity-verifier): verifies video file integrity
+- [if-fundamentals](https://github.com/fairuzardion/if-fundamentals): what I learn and the code I write
 
-Also: [video-integrity-verifier](https://github.com/fairuzardion/video-integrity-verifier)
+### Most Used Languages
+<p align="center"><img src="./languages.svg" width="100%" alt="Most used languages" /></p>
 
 <p align="center"><img src="./signal.svg" width="100%" alt="Contribution signal" /></p>
