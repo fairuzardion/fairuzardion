@@ -11,4 +11,4 @@ Student into **programming**, **cybersecurity**, and **quantum computing**. Curr
 ### Most Used Languages
 <p align="center"><img src="./languages.svg" width="100%" alt="Most used languages" /></p>
 
-<p align="center"><img src="./signal.svg" width="100%" alt="Contribution signal" /></p>
+<p align="center"><img src="./signals.svg" width="100%" alt="Contribution signal" /></p>
