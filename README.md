@@ -32,4 +32,7 @@
 
 ---
 
-<sub>Thanks for stopping by.</sub>
+<p align="center">
+  <img src="https://media.giphy.com/media/7NoNw4pMNTvgc/giphy.gif" width="64" alt="cat" /><br>
+  <sub>Thanks for stopping by.</sub>
+</p>
