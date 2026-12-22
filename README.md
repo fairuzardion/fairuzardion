@@ -29,5 +29,3 @@
   <img src="https://media.giphy.com/media/7NoNw4pMNTvgc/giphy.gif" width="90" alt="cat" /><br>
   <sub>Thanks for stopping by.</sub>
 </p>
-
-bro lebih bagusin ini nya bro tapi ga norak
