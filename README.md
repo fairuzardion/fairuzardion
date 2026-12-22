@@ -20,7 +20,13 @@
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fairuzardion&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&border_radius=10" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fairuzardion&show_icons=true&theme=github_dark&hide_border=true&border_radius=10&include_all_commits=true" alt="GitHub Stats" />
+  &nbsp;
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fairuzardion&layout=compact&langs_count=6&theme=github_dark&hide_border=true&border_radius=10" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fairuzardion&theme=github-dark-blue&hide_border=true&border_radius=10" alt="GitHub Streak" />
 </p>
 
 ---
