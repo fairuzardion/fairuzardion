@@ -5,7 +5,6 @@ Student into **programming**, **cybersecurity**, and **quantum computing**. Curr
 
 ### Projects
 - [VirlySentry_SourceCodeScanner](https://github.com/fairuzardion/VirlySentry_SourceCodeScanner): static source code security scanner
-- [video-integrity-verifier](https://github.com/fairuzardion/video-integrity-verifier): verifies video file integrity
 - [if-fundamentals](https://github.com/fairuzardion/if-fundamentals): what I learn and the code I write
 
 ### Most Used Languages
