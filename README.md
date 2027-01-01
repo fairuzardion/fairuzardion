@@ -5,7 +5,7 @@ Student into **programming**, **cybersecurity**, and **quantum computing**. Curr
 
 ### Projects
 - [VirlySentry_SourceCodeScanner](https://github.com/fairuzardion/VirlySentry_SourceCodeScanner): static source code security scanner.
-- [if-fundamentals](https://github.com/fairuzardion/if-fundamentals): what I learn and the code I write.
+- [if-fundamentals](https://github.com/fairuzardion/if-fundamentals): what I learn and the code I write when as a student informatics engineering.
 - [Auto-Subdomain-Takeovers](https://github.com/fairuzardion/Auto-Subdomain-Takeovers): this tools is used for automated scanning subdomain takeover, just run it in VPS(Virtual Private Server).
 
 ### Most Used Languages
