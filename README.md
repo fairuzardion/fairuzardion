@@ -1,7 +1,7 @@
 <p align="center"><img src="./header.svg" width="100%" alt="noexperience" /></p>
 
 ### About
-Student into **programming**, **cybersecurity**, and **quantum computing**. Currently digging into cybersecurity.
+Student who interested to **programming**, **cybersecurity**, and **quantum computing**. Currently digging into cybersecurity.
 
 ### Projects
 - [VirlySentry_SourceCodeScanner](https://github.com/fairuzardion/VirlySentry_SourceCodeScanner): static source code security scanner.
