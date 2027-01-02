@@ -9,6 +9,12 @@ Student who interested to **programming**, **cybersecurity**, and **quantum comp
 - [Auto-Subdomain-Takeovers](https://github.com/fairuzardion/Auto-Subdomain-Takeovers): this tools is used for automated scanning subdomain takeover, just run it in VPS(Virtual Private Server).
 
 ### Most Used Languages
-<p align="center"><img src="./languages.svg" width="100%" alt="Most used languages" /></p>
+```txt
+Java                  -                     ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⣀⣀⣀⣀   45.60 %
+C++                   -                     ⣿⣿⣿⣿⣿⣿⣿⣿⣆⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   17.70 %
+Shell                 -                     ⣿⣿⣿⣿⣿⣿⣿⣿⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   17.30 %
+Python                -                     ⣿⣿⣿⣿⣿⣿⣿⣷⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   17.00 %
+HTML                  -                     ⣧⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   01.20 %
+```
 
 <p align="center"><img src="./signalss.svg" width="100%" alt="Contribution signal" /></p>
