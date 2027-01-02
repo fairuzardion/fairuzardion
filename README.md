@@ -17,4 +17,4 @@ Java                        ⣿⣿⣿⣿⣿⣿⣿⣷⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 Shell                       ⣧⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   02.40 %
 ```
 
-<p align="center"><img src="./signalss.svg" width="100%" alt="Contribution signal" /></p>
+<!-- <p align="center"><img src="./signalss.svg" width="100%" alt="Contribution signal" /></p> -->
